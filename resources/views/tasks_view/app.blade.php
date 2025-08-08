@@ -9,6 +9,9 @@
 
     </head>
     <body>
-        <h1>La page layout</h1>
+        <div class="container">
+            <h1>Mon Gestionnaire de Taches</h1>
+            @yield('content')
+        </div>
     </body>
     </html>
